@@ -9,7 +9,7 @@ import os
 from datetime import datetime, date
 
 # ── CUSTOMIZE THESE ───────────────────────────────────────────────────────────
-GOAL = 25000                          # Your goal amount in dollars
+GOAL = 40000                          # Your goal amount in dollars
 GOAL_DATE = date(2026, 12, 31)        # The date you want to hit your goal
 START_DATE = date(2026, 1, 1)         # The date you started tracking
 # ─────────────────────────────────────────────────────────────────────────────
