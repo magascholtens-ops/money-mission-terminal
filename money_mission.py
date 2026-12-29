@@ -11,7 +11,7 @@ from datetime import datetime, date
 # ── CUSTOMIZE THESE ───────────────────────────────────────────────────────────
 GOAL = 40000                          # Your goal amount in dollars
 GOAL_DATE = date(2027, 12, 31)        # The date you want to hit your goal
-START_DATE = date(2026, 9, 1)         # The date you started tracking
+START_DATE = date(2026,12, 31)         # The date you started tracking
 # ─────────────────────────────────────────────────────────────────────────────
 
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "money_mission_data.json")
